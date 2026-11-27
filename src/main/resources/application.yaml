@@ -1,0 +1,9 @@
+server:
+  port: 8080
+app:
+  # Segundos de vida del token. Para ensayar el 401 en la app:
+  #   .\mvnw spring-boot:run "-Dspring-boot.run.arguments=--app.token.expira-segundos=60"
+  token:
+    expira-segundos: 3600
+  # Las citas "de hoy" se calculan con la hora de Juliaca.
+  zona-horaria: America/Lima
